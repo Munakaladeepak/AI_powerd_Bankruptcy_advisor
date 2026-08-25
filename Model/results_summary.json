@@ -1,0 +1,12 @@
+{
+  "xgboost_smote": {
+    "roc_auc": 0.9570075757575758,
+    "threshold": 0.3
+  },
+  "xgboost_no_smote": {
+    "roc_auc": 0.959469696969697
+  },
+  "logistic_regression": {
+    "roc_auc": 0.6169421487603306
+  }
+}

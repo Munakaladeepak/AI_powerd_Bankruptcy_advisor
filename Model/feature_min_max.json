@@ -1,0 +1,378 @@
+{
+  "ROA(C) before interest and depreciation before interest": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "ROA(A) before interest and % after tax": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "ROA(B) before interest and depreciation after tax": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Operating Gross Margin": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Realized Sales Gross Margin": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Operating Profit Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Pre-tax net Interest Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "After-tax net Interest Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Non-industry income and expenditure/revenue": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Continuous interest rate (after tax)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Operating Expense Rate": {
+    "min": 0.0,
+    "max": 9990000000.0
+  },
+  "Research and development expense rate": {
+    "min": 0.0,
+    "max": 9980000000.0
+  },
+  "Cash flow rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Interest-bearing debt interest rate": {
+    "min": 0.0,
+    "max": 990000000.0
+  },
+  "Tax rate (A)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Net Value Per Share (B)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Net Value Per Share (A)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Net Value Per Share (C)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Persistent EPS in the Last Four Seasons": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Cash Flow Per Share": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Revenue Per Share (Yuan \u00a5)": {
+    "min": 0.0,
+    "max": 3020000000.0
+  },
+  "Operating Profit Per Share (Yuan \u00a5)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Per Share Net profit before tax (Yuan \u00a5)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Realized Sales Gross Profit Growth Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Operating Profit Growth Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "After-tax Net Profit Growth Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Regular Net Profit Growth Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Continuous Net Profit Growth Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Total Asset Growth Rate": {
+    "min": 0.0,
+    "max": 9990000000.0
+  },
+  "Net Value Growth Rate": {
+    "min": 0.0,
+    "max": 9330000000.0
+  },
+  "Total Asset Return Growth Rate Ratio": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Cash Reinvestment %": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Current Ratio": {
+    "min": 0.0,
+    "max": 2750000000.0
+  },
+  "Quick Ratio": {
+    "min": 0.0,
+    "max": 9230000000.0
+  },
+  "Interest Expense Ratio": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Total debt/Total net worth": {
+    "min": 0.0,
+    "max": 9940000000.0
+  },
+  "Debt ratio %": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Net worth/Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Long-term fund suitability ratio (A)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Borrowing dependency": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Contingent liabilities/Net worth": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Operating profit/Paid-in capital": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Net profit before tax/Paid-in capital": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Inventory and accounts receivable/Net value": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Total Asset Turnover": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Accounts Receivable Turnover": {
+    "min": 0.0,
+    "max": 9740000000.0
+  },
+  "Average Collection Days": {
+    "min": 0.0,
+    "max": 9730000000.0
+  },
+  "Inventory Turnover Rate (times)": {
+    "min": 0.0,
+    "max": 9990000000.0
+  },
+  "Fixed Assets Turnover Frequency": {
+    "min": 0.0,
+    "max": 9990000000.0
+  },
+  "Net Worth Turnover Rate (times)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Revenue per person": {
+    "min": 0.0,
+    "max": 8810000000.0
+  },
+  "Operating profit per person": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Allocation rate per person": {
+    "min": 0.0,
+    "max": 9570000000.0
+  },
+  "Working Capital to Total Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Quick Assets/Total Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Current Assets/Total Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Cash/Total Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Quick Assets/Current Liability": {
+    "min": 0.0,
+    "max": 8820000000.0
+  },
+  "Cash/Current Liability": {
+    "min": 0.0,
+    "max": 9650000000.0
+  },
+  "Current Liability to Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Operating Funds to Liability": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Inventory/Working Capital": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Inventory/Current Liability": {
+    "min": 0.0,
+    "max": 9910000000.0
+  },
+  "Current Liabilities/Liability": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Working Capital/Equity": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Current Liabilities/Equity": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Long-term Liability to Current Assets": {
+    "min": 0.0,
+    "max": 9540000000.0
+  },
+  "Retained Earnings to Total Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Total income/Total expense": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Total expense/Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Current Asset Turnover Rate": {
+    "min": 0.0,
+    "max": 10000000000.0
+  },
+  "Quick Asset Turnover Rate": {
+    "min": 0.0,
+    "max": 10000000000.0
+  },
+  "Working capitcal Turnover Rate": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Cash Turnover Rate": {
+    "min": 0.0,
+    "max": 10000000000.0
+  },
+  "Cash Flow to Sales": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Fixed Assets to Assets": {
+    "min": 0.0,
+    "max": 8320000000.0
+  },
+  "Current Liability to Liability": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Current Liability to Equity": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Equity to Long-term Liability": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Cash Flow to Total Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Cash Flow to Liability": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "CFO to Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Cash Flow to Equity": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Current Liability to Current Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Liability-Assets Flag": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Net Income to Total Assets": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Total assets to GNP price": {
+    "min": 0.0,
+    "max": 9820000000.0
+  },
+  "No-credit Interval": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Gross Profit to Sales": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Net Income to Stockholder's Equity": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Liability to Equity": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Degree of Financial Leverage (DFL)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Interest Coverage Ratio (Interest expense to EBIT)": {
+    "min": 0.0,
+    "max": 1.0
+  },
+  "Equity to Liability": {
+    "min": 0.0,
+    "max": 1.0
+  }
+}

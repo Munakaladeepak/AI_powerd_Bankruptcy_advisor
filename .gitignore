@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated PDFs (keep Model/ assets tracked)
+*.pdf
+
+# Large data dumps (Model/*.pkl and Model/*.json are tracked)
+data.csv/
+data.csv
+*.joblib
+*.h5
+*.pkl
+!Model/
+!Model/**/*.pkl
+!Model/**/*.json
+
+# Logs
+*.log

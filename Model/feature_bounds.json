@@ -1,0 +1,378 @@
+{
+  "ROA(C) before interest and depreciation before interest": {
+    "min": 0.33787646858089954,
+    "max": 0.6643816116608978
+  },
+  "ROA(A) before interest and % after tax": {
+    "min": 0.3524792847797642,
+    "max": 0.7206617967727867
+  },
+  "ROA(B) before interest and depreciation after tax": {
+    "min": 0.371831468494031,
+    "max": 0.7083944536645431
+  },
+  "Operating Gross Margin": {
+    "min": 0.5807937560356885,
+    "max": 0.652017469263034
+  },
+  "Realized Sales Gross Margin": {
+    "min": 0.5812587382349129,
+    "max": 0.6519900834546482
+  },
+  "Operating Profit Rate": {
+    "min": 0.9975820518183087,
+    "max": 0.9994032008892517
+  },
+  "Pre-tax net Interest Rate": {
+    "min": 0.7952177305993752,
+    "max": 0.7981566299045326
+  },
+  "After-tax net Interest Rate": {
+    "min": 0.8073152786067008,
+    "max": 0.8099667475973382
+  },
+  "Non-industry income and expenditure/revenue": {
+    "min": 0.3021976811889845,
+    "max": 0.3048202110563236
+  },
+  "Continuous interest rate (after tax)": {
+    "min": 0.77956795118921,
+    "max": 0.7822679383611072
+  },
+  "Operating Expense Rate": {
+    "min": 0.0001023382971069,
+    "max": 9790000000.0
+  },
+  "Research and development expense rate": {
+    "min": 0.0,
+    "max": 9440000000.0
+  },
+  "Cash flow rate": {
+    "min": 0.4375511772057403,
+    "max": 0.516604010971037
+  },
+  "Interest-bearing debt interest rate": {
+    "min": 0.0,
+    "max": 758199999.9999971
+  },
+  "Tax rate (A)": {
+    "min": 0.0,
+    "max": 0.6435610891790663
+  },
+  "Net Value Per Share (B)": {
+    "min": 0.14051409548691615,
+    "max": 0.310390628292107
+  },
+  "Net Value Per Share (A)": {
+    "min": 0.140027811723063,
+    "max": 0.310390628292107
+  },
+  "Net Value Per Share (C)": {
+    "min": 0.140027811723063,
+    "max": 0.310390628292107
+  },
+  "Persistent EPS in the Last Four Seasons": {
+    "min": 0.1638612082821219,
+    "max": 0.33212063912262396
+  },
+  "Cash Flow Per Share": {
+    "min": 0.2819742519629338,
+    "max": 0.36801301549126386
+  },
+  "Revenue Per Share (Yuan \u00a5)": {
+    "min": 0.001469818654808886,
+    "max": 0.21524600329718524
+  },
+  "Operating Profit Per Share (Yuan \u00a5)": {
+    "min": 0.06663626740493442,
+    "max": 0.20060581385880577
+  },
+  "Per Share Net profit before tax (Yuan \u00a5)": {
+    "min": 0.12277472320554353,
+    "max": 0.2827596595616476
+  },
+  "Realized Sales Gross Profit Growth Rate": {
+    "min": 0.021671274392881336,
+    "max": 0.024486012793435066
+  },
+  "Operating Profit Growth Rate": {
+    "min": 0.846385795206861,
+    "max": 0.8509069659771678
+  },
+  "After-tax Net Profit Growth Rate": {
+    "min": 0.6784933875230285,
+    "max": 0.6972833722166787
+  },
+  "Regular Net Profit Growth Rate": {
+    "min": 0.6785088970033398,
+    "max": 0.6967836127417341
+  },
+  "Continuous Net Profit Growth Rate": {
+    "min": 0.21661176935034948,
+    "max": 0.21855932318492238
+  },
+  "Total Asset Growth Rate": {
+    "min": 0.000102098343486038,
+    "max": 9758199999.999996
+  },
+  "Net Value Growth Rate": {
+    "min": 0.00032435855634103,
+    "max": 0.0011991019816224393
+  },
+  "Total Asset Return Growth Rate Ratio": {
+    "min": 0.2618762617432451,
+    "max": 0.26775765205026
+  },
+  "Cash Reinvestment %": {
+    "min": 0.3211307328340975,
+    "max": 0.4210130024961815
+  },
+  "Current Ratio": {
+    "min": 0.0023898334170563617,
+    "max": 0.0745945504070188
+  },
+  "Quick Ratio": {
+    "min": 0.000408266135320886,
+    "max": 0.0658596084527883
+  },
+  "Interest Expense Ratio": {
+    "min": 0.6242364899110971,
+    "max": 0.6382891261763538
+  },
+  "Total debt/Total net worth": {
+    "min": 0.000493256367466396,
+    "max": 0.039332585560692614
+  },
+  "Debt ratio %": {
+    "min": 0.0141488043051063,
+    "max": 0.2386673519363906
+  },
+  "Net worth/Assets": {
+    "min": 0.761332648063609,
+    "max": 0.985851195694894
+  },
+  "Long-term fund suitability ratio (A)": {
+    "min": 0.00491070983882388,
+    "max": 0.04839199067211144
+  },
+  "Borrowing dependency": {
+    "min": 0.36963718146295,
+    "max": 0.4002007680900414
+  },
+  "Contingent liabilities/Net worth": {
+    "min": 0.0053658477137564,
+    "max": 0.01004258067661111
+  },
+  "Operating profit/Paid-in capital": {
+    "min": 0.06700294754669663,
+    "max": 0.1993398146791081
+  },
+  "Net profit before tax/Paid-in capital": {
+    "min": 0.12751708015986774,
+    "max": 0.27692768267853124
+  },
+  "Inventory and accounts receivable/Net value": {
+    "min": 0.3939216503242803,
+    "max": 0.4342003126913289
+  },
+  "Total Asset Turnover": {
+    "min": 0.0089955022488755,
+    "max": 0.5229685157421283
+  },
+  "Accounts Receivable Turnover": {
+    "min": 0.00033514248323570603,
+    "max": 0.025451918882452556
+  },
+  "Average Collection Days": {
+    "min": 0.000410491125750832,
+    "max": 0.02241019225760721
+  },
+  "Inventory Turnover Rate (times)": {
+    "min": 0.000102067391075464,
+    "max": 9730000000.0
+  },
+  "Fixed Assets Turnover Frequency": {
+    "min": 0.0001036401915149,
+    "max": 9460000000.0
+  },
+  "Net Worth Turnover Rate (times)": {
+    "min": 0.01035161290322581,
+    "max": 0.175441935483871
+  },
+  "Revenue per person": {
+    "min": 0.002278747998766142,
+    "max": 0.277771073542584
+  },
+  "Operating profit per person": {
+    "min": 0.35728477420230187,
+    "max": 0.5050901155559573
+  },
+  "Allocation rate per person": {
+    "min": 0.00022631532095891604,
+    "max": 0.16560510164993464
+  },
+  "Working Capital to Total Assets": {
+    "min": 0.6844053059617183,
+    "max": 0.9597363274154959
+  },
+  "Quick Assets/Total Assets": {
+    "min": 0.04082157670280719,
+    "max": 0.8664960609266673
+  },
+  "Current Assets/Total Assets": {
+    "min": 0.0857768474082277,
+    "max": 0.9581493515203525
+  },
+  "Cash/Total Assets": {
+    "min": 0.002647754223989618,
+    "max": 0.6765464444859506
+  },
+  "Quick Assets/Current Liability": {
+    "min": 0.000549138285835022,
+    "max": 0.06661983483725709
+  },
+  "Cash/Current Liability": {
+    "min": 0.00017290692054684802,
+    "max": 0.21521205745236954
+  },
+  "Current Liability to Assets": {
+    "min": 0.011703514864068789,
+    "max": 0.22594050052191153
+  },
+  "Operating Funds to Liability": {
+    "min": 0.28461154658718707,
+    "max": 0.46781943633589435
+  },
+  "Inventory/Working Capital": {
+    "min": 0.27325842298573344,
+    "max": 0.28365442035557376
+  },
+  "Inventory/Current Liability": {
+    "min": 0.0,
+    "max": 1415599999.9999766
+  },
+  "Current Liabilities/Liability": {
+    "min": 0.2056602293118863,
+    "max": 1.0
+  },
+  "Working Capital/Equity": {
+    "min": 0.7231977341359583,
+    "max": 0.7439639760516021
+  },
+  "Current Liabilities/Equity": {
+    "min": 0.32649349868561006,
+    "max": 0.3540528039122827
+  },
+  "Long-term Liability to Current Assets": {
+    "min": 0.0,
+    "max": 1398199999.9999971
+  },
+  "Retained Earnings to Total Assets": {
+    "min": 0.8539819783880495,
+    "max": 0.9705478284788053
+  },
+  "Total income/Total expense": {
+    "min": 0.001835222999865354,
+    "max": 0.003720560233790107
+  },
+  "Total expense/Assets": {
+    "min": 0.00429308198081816,
+    "max": 0.12889936786833736
+  },
+  "Current Asset Turnover Rate": {
+    "min": 0.00010213083565054,
+    "max": 9788199999.999996
+  },
+  "Quick Asset Turnover Rate": {
+    "min": 0.000101678822242952,
+    "max": 9830000000.0
+  },
+  "Working capitcal Turnover Rate": {
+    "min": 0.5937936080294335,
+    "max": 0.5945418996531148
+  },
+  "Cash Turnover Rate": {
+    "min": 0.000102958570834146,
+    "max": 9620000000.0
+  },
+  "Cash Flow to Sales": {
+    "min": 0.67137472224698,
+    "max": 0.6717750505259912
+  },
+  "Fixed Assets to Assets": {
+    "min": 0.0037514397822468546,
+    "max": 0.790927811620366
+  },
+  "Current Liability to Liability": {
+    "min": 0.2056602293118863,
+    "max": 1.0
+  },
+  "Current Liability to Equity": {
+    "min": 0.32649349868561006,
+    "max": 0.3540528039122827
+  },
+  "Equity to Long-term Liability": {
+    "min": 0.110933233663468,
+    "max": 0.14184960787941767
+  },
+  "Cash Flow to Total Assets": {
+    "min": 0.523565616107502,
+    "max": 0.8060478659012615
+  },
+  "Cash Flow to Liability": {
+    "min": 0.39400895177756323,
+    "max": 0.5521660287276192
+  },
+  "CFO to Assets": {
+    "min": 0.4291632586280175,
+    "max": 0.7353530441035575
+  },
+  "Cash Flow to Equity": {
+    "min": 0.2951825061828747,
+    "max": 0.3382179401701844
+  },
+  "Current Liability to Current Assets": {
+    "min": 0.003789639339520182,
+    "max": 0.11304040893176533
+  },
+  "Liability-Assets Flag": {
+    "min": 0.0,
+    "max": 0.0
+  },
+  "Net Income to Total Assets": {
+    "min": 0.6797753938576105,
+    "max": 0.8882864317939747
+  },
+  "Total assets to GNP price": {
+    "min": 0.000173955824099512,
+    "max": 0.16655203860238738
+  },
+  "No-credit Interval": {
+    "min": 0.6154255021076147,
+    "max": 0.6333770304023946
+  },
+  "Gross Profit to Sales": {
+    "min": 0.5807903804048482,
+    "max": 0.6520143757482113
+  },
+  "Net Income to Stockholder's Equity": {
+    "min": 0.8260976155039421,
+    "max": 0.846425100973634
+  },
+  "Liability to Equity": {
+    "min": 0.2751023328378516,
+    "max": 0.30009855331046664
+  },
+  "Degree of Financial Leverage (DFL)": {
+    "min": 0.02532234303584927,
+    "max": 0.03650614676222216
+  },
+  "Interest Coverage Ratio (Interest expense to EBIT)": {
+    "min": 0.5552355363847225,
+    "max": 0.5729753085540829
+  },
+  "Equity to Liability": {
+    "min": 0.013799879229672253,
+    "max": 0.23394276868659974
+  }
+}

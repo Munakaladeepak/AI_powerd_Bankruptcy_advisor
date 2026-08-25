@@ -1,0 +1,8 @@
+{
+  "model": "17-feature XGBoost + SMOTE (SME-practical feature set)",
+  "roc_auc": 0.9339187327823691,
+  "threshold": 0.3,
+  "bankrupt_precision": 0.24812030075187969,
+  "bankrupt_recall": 0.75,
+  "dropped_feature": "Inventory Turnover Rate (times) - excluded due to >10% sentinel/corrupted values in source dataset"
+}

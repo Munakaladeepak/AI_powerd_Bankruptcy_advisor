@@ -1,0 +1,14 @@
+{
+  "model": "XGBoost + SMOTE, 12 SME-practical features",
+  "roc_auc": 0.9249311294765841,
+  "threshold": 0.3,
+  "bankrupt_precision": 0.22142857142857142,
+  "bankrupt_recall": 0.7045454545454546,
+  "comparison": {
+    "94_feature_xgboost_smote": 0.957,
+    "94_feature_xgboost_no_smote": 0.9595,
+    "94_feature_logistic_regression": 0.617,
+    "final_12_feature_xgboost_smote": 0.9249311294765841
+  },
+  "dropped_features_note": "5 features (Current Ratio, Quick Ratio, Total debt/Total net worth, Cash/Current Liability, Accounts Receivable Turnover) and 1 feature (Inventory Turnover Rate) were excluded after discovering their columns in the source dataset used an undocumented, non-standard transformation (values scaling into the billions), making it impossible to reliably map real-world computed ratios onto the model's expected scale for those specific features."
+}

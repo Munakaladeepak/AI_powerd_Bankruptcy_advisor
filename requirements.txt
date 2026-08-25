@@ -1,0 +1,9 @@
+streamlit
+xgboost==2.1.4
+shap
+pandas
+numpy
+scikit-learn
+plotly
+joblib
+fpdf2
